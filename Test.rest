@@ -1,0 +1,6 @@
+Here are some ideas.
+
+..code::
+    a^2 + b^2
+
+Here are some more:
